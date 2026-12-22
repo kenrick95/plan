@@ -10,6 +10,10 @@ This assumes you have a clone of the repository locally.
 
 ### When a new semester came up
 
+The weekly **Update NTU data** workflow checks the NTU Class Schedule for a newer regular semester after the timetable refresh. If it finds one, the **Check for a new NTU semester** step fails and names the semester in the run annotation. [NTU Class Schedule](https://wish.wis.ntu.edu.sg/webexe/owa/AUS_SCHEDULE.class)
+
+Scheduled run notifications go to the account associated with the schedule if it has Actions notifications enabled. [GitHub Actions notification settings](https://docs.github.com/en/subscriptions-and-notifications/how-tos/managing-github-actions-notifications)
+
 1. Read NTU's published academic calendar PDF and add the new semester's four dates to `academic-calendar.json` in `YYYY-MM-DD` format. Keep the previous entries; the updater selects the latest year and semester.
 2. Commit and push the calendar change. The scheduled update runs each Monday at 04:17 UTC, or you can start **Update NTU data** from GitHub Actions immediately. It fetches course and exam timetables, validates them, updates the site defaults, commits the resulting files, and deploys them. A failed fetch or parse stops before publishing; check the Actions log and retry when NTU has published the data.
 

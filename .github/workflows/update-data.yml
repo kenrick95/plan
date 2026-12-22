@@ -19,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
       - name: Install PHP extensions
+        id: install_php
         run: sudo apt-get update && sudo apt-get install -y php-cli php-curl php-xml
       - name: Fetch, parse, and validate
         run: php scripts/update_data.php
@@ -59,3 +60,10 @@ jobs:
           DEPLOY_TARGET: ${{ secrets.DEPLOY_TARGET }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+      - name: Check for a new NTU semester
+        if: ${{ !cancelled() && steps.install_php.outcome == 'success' }}
+        run: |
+          curl --fail --silent --show-error --max-time 30 --retry 2 --retry-max-time 60 \
+            --output "$RUNNER_TEMP/ntu-class-schedule.html" \
+            https://wish.wis.ntu.edu.sg/webexe/owa/AUS_SCHEDULE.class
+          php scripts/update_data.php --check-semester < "$RUNNER_TEMP/ntu-class-schedule.html"

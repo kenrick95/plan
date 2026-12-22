@@ -54,6 +54,41 @@ function currentSemester($root) {
     return $entries[0];
 }
 
+function checkPublishedSemester($entry, $html) {
+    $document = new DOMDocument();
+    if (trim($html) === '' || !$document->loadHTML($html, LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING)) {
+        fail('Could not read NTU Class Schedule HTML');
+    }
+
+    $xpath = new DOMXPath($document);
+    $latest = null;
+    foreach ($xpath->query('//select[@name="acadsem"]/option/@value') as $option) {
+        if (preg_match('/\A(\d{4});([12])\z/', trim($option->value), $match)) {
+            $semester = [(int)$match[1], (int)$match[2]];
+            if ($latest === null || $semester > $latest) {
+                $latest = $semester;
+            }
+        }
+    }
+    if ($latest === null) {
+        fail('Could not find any regular semesters in the NTU Class Schedule');
+    }
+
+    [$year, $semester] = $latest;
+    if ($latest <= [$entry['year'], $entry['semester']]) {
+        echo "NTU Class Schedule lists no newer semester (latest: $year semester $semester).\n";
+        return true;
+    }
+
+    $message = "NTU Class Schedule lists $year semester $semester. Add its teaching and recess dates to academic-calendar.json and run Update NTU data.";
+    if (getenv('GITHUB_ACTIONS') === 'true') {
+        echo "::error title=New NTU semester available::$message\n";
+    } else {
+        fwrite(STDERR, "$message\n");
+    }
+    return false;
+}
+
 function runPhp($directory, $script, $year, $semester) {
     $started = microtime(true);
     echo "Starting $script in $directory (year=$year, semester=$semester)\n";
@@ -176,6 +211,10 @@ function publishDefaults($root, $backend, $entry) {
 }
 
 try {
+    if ($argc === 2 && $argv[1] === '--check-semester') {
+        exit(checkPublishedSemester(currentSemester($root), stream_get_contents(STDIN)) ? 0 : 1);
+    }
+
     echo "PHP " . PHP_VERSION . " (" . PHP_BINARY . ")\n";
     foreach (['curl', 'dom', 'SimpleXML'] as $extension) {
         if (!extension_loaded($extension)) {
