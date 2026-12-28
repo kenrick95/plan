@@ -1377,7 +1377,7 @@ Array
             [time] => 5.00 pm
             [code] => PH2101
             [name] => QUANTUM MECHANICS 1
-            [duration] => 2 hr 30 min
+            [duration] => 2 hr
         )
 
     [SC1305] => Array

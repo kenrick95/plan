@@ -212913,7 +212913,7 @@ Array
                                                     [duration] => 0.83333333333333
                                                 )
 
-                                            [location] => SPMS-TR+13
+                                            [location] => LHS-TR+52
                                             [flag] => 2
                                             [remarks] => Teaching Wk2,3,5,6,8,11,13
                                         )
@@ -213309,7 +213309,7 @@ Array
                                                     [duration] => 0.83333333333333
                                                 )
 
-                                            [location] => SPMS-TR+13
+                                            [location] => LHS-TR+52
                                             [flag] => 2
                                             [remarks] => Teaching Wk2,3,5,6,8,11,13
                                         )
@@ -245848,6 +245848,97 @@ Array
 
         )
 
+    [PH4423] => Array
+        (
+            [name] => ADVANCED TOPICS IN ASTROPHYSICS*~
+            [au] =>  3.0 AU
+            [index] => Array
+                (
+                    [0] => Array
+                        (
+                            [index_number] => 70843
+                            [details] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [type] => LEC/STUDIO
+                                            [group] => LE
+                                            [day] => THU
+                                            [time] => Array
+                                                (
+                                                    [full] => 1730-1920
+                                                    [start] => 1730
+                                                    [end] => 1920
+                                                    [duration] => 1.8333333333333
+                                                )
+
+                                            [location] => SPMS-TR+9
+                                            [flag] => 0
+                                            [remarks] => Teaching Wk1-6
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [type] => LEC/STUDIO
+                                            [group] => LE
+                                            [day] => TUE
+                                            [time] => Array
+                                                (
+                                                    [full] => 1730-1920
+                                                    [start] => 1730
+                                                    [end] => 1920
+                                                    [duration] => 1.8333333333333
+                                                )
+
+                                            [location] => SPMS-TR+9
+                                            [flag] => 0
+                                            [remarks] => Teaching Wk1-7
+                                        )
+
+                                    [2] => Array
+                                        (
+                                            [type] => TUT
+                                            [group] => T
+                                            [day] => THU
+                                            [time] => Array
+                                                (
+                                                    [full] => 1930-2020
+                                                    [start] => 1930
+                                                    [end] => 2020
+                                                    [duration] => 0.83333333333333
+                                                )
+
+                                            [location] => SPMS-TR+9
+                                            [flag] => 0
+                                            [remarks] => Teaching Wk1-6
+                                        )
+
+                                    [3] => Array
+                                        (
+                                            [type] => TUT
+                                            [group] => T
+                                            [day] => TUE
+                                            [time] => Array
+                                                (
+                                                    [full] => 1930-2020
+                                                    [start] => 1930
+                                                    [end] => 2020
+                                                    [duration] => 0.83333333333333
+                                                )
+
+                                            [location] => SPMS-TR+9
+                                            [flag] => 0
+                                            [remarks] => Teaching Wk1-7
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
     [PH4508] => Array
         (
             [name] => INTRODUCTION TO GENERAL RELATIVITY*~
@@ -247682,7 +247773,7 @@ Array
                                                     [duration] => 2.8333333333333
                                                 )
 
-                                            [location] => RPR SR1
+                                            [location] => RPR-SR1
                                             [flag] => 0
                                             [remarks] => Teaching Wk1-9,11-13
                                         )
@@ -247727,7 +247818,7 @@ Array
                                                     [duration] => 2.8333333333333
                                                 )
 
-                                            [location] => RPR SR2
+                                            [location] => RPR-SR1
                                             [flag] => 0
                                             [remarks] => Teaching Wk1-9,11-13
                                         )
@@ -247772,7 +247863,7 @@ Array
                                                     [duration] => 2.8333333333333
                                                 )
 
-                                            [location] => S3.1-B4-S1
+                                            [location] => RPR-SR1
                                             [flag] => 0
                                             [remarks] => Teaching Wk1-9,11-13
                                         )
@@ -261879,105 +261970,6 @@ Array
                                                 )
 
                                             [location] => HWLAB2
-                                            [flag] => 0
-                                            [remarks] => 
-                                        )
-
-                                )
-
-                        )
-
-                    [40] => Array
-                        (
-                            [index_number] => 10129
-                            [details] => Array
-                                (
-                                    [0] => Array
-                                        (
-                                            [type] => LEC/STUDIO
-                                            [group] => SCL1
-                                            [day] => TUE
-                                            [time] => Array
-                                                (
-                                                    [full] => 1430-1620
-                                                    [start] => 1430
-                                                    [end] => 1620
-                                                    [duration] => 1.8333333333333
-                                                )
-
-                                            [location] => ONLINE
-                                            [flag] => 0
-                                            [remarks] => Teaching Wk10
-                                        )
-
-                                    [1] => Array
-                                        (
-                                            [type] => LEC/STUDIO
-                                            [group] => SCL1
-                                            [day] => TUE
-                                            [time] => Array
-                                                (
-                                                    [full] => 1430-1620
-                                                    [start] => 1430
-                                                    [end] => 1620
-                                                    [duration] => 1.8333333333333
-                                                )
-
-                                            [location] => LKC-LT
-                                            [flag] => 0
-                                            [remarks] => Teaching Wk1-9,11-13
-                                        )
-
-                                    [2] => Array
-                                        (
-                                            [type] => TUT
-                                            [group] => MACS2
-                                            [day] => FRI
-                                            [time] => Array
-                                                (
-                                                    [full] => 1630-1720
-                                                    [start] => 1630
-                                                    [end] => 1720
-                                                    [duration] => 0.83333333333333
-                                                )
-
-                                            [location] => TR+15
-                                            [flag] => 0
-                                            [remarks] => Teaching Wk2-9,11-13
-                                        )
-
-                                    [3] => Array
-                                        (
-                                            [type] => TUT
-                                            [group] => MACS2
-                                            [day] => FRI
-                                            [time] => Array
-                                                (
-                                                    [full] => 1630-1720
-                                                    [start] => 1630
-                                                    [end] => 1720
-                                                    [duration] => 0.83333333333333
-                                                )
-
-                                            [location] => ONLINE
-                                            [flag] => 0
-                                            [remarks] => Teaching Wk10
-                                        )
-
-                                    [4] => Array
-                                        (
-                                            [type] => LAB
-                                            [group] => MACS2
-                                            [day] => FRI
-                                            [time] => Array
-                                                (
-                                                    [full] => 1130-1320
-                                                    [start] => 1130
-                                                    [end] => 1320
-                                                    [duration] => 1.8333333333333
-                                                )
-
-                                            [location] => HWLAB3
                                             [flag] => 0
                                             [remarks] => 
                                         )

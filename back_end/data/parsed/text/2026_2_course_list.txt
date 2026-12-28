@@ -6236,593 +6236,599 @@ Array
 
     [1039] => Array
         (
+            [code] => PH4423
+            [name] => ADVANCED TOPICS IN ASTROPHYSICS*~
+        )
+
+    [1040] => Array
+        (
             [code] => PH4508
             [name] => INTRODUCTION TO GENERAL RELATIVITY*~
         )
 
-    [1040] => Array
+    [1041] => Array
         (
             [code] => PH4509
             [name] => QUANTUM FIELD THEORY*~
         )
 
-    [1041] => Array
+    [1042] => Array
         (
             [code] => PH4511
             [name] => SEMINAR IN MATHEMATICAL PHYSICS
         )
 
-    [1042] => Array
+    [1043] => Array
         (
             [code] => PH4601
             [name] => PHYSICS OF SEMICONDUCTOR & DEVICES*~
         )
 
-    [1043] => Array
+    [1044] => Array
         (
             [code] => PS0002
             [name] => INTRODUCTION TO DATA SCIENCE & ARTIFICIAL INTELLIGENCE
         )
 
-    [1044] => Array
+    [1045] => Array
         (
             [code] => PS5886
             [name] => MAKING & TINKERING (LITE I)*~#
         )
 
-    [1045] => Array
+    [1046] => Array
         (
             [code] => RE1012
             [name] => MATHEMATICS II
         )
 
-    [1046] => Array
+    [1047] => Array
         (
             [code] => RE1016
             [name] => ENGINEERING COMPUTATION
         )
 
-    [1047] => Array
+    [1048] => Array
         (
             [code] => RE1017
             [name] => INTRODUCTION TO ENGINEERING MECHANICS
         )
 
-    [1048] => Array
+    [1049] => Array
         (
             [code] => RE1018
             [name] => INTRODUCTORY THERMAL SCIENCES, ELECTRICITY & MAGNETISM
         )
 
-    [1049] => Array
+    [1050] => Array
         (
             [code] => RE1201
             [name] => ACCOUNTING FOR MANAGERIAL DECISIONS
         )
 
-    [1050] => Array
+    [1051] => Array
         (
             [code] => RE1202
             [name] => FOUNDATIONS OF ENGINEERING LEADERSHIP
         )
 
-    [1051] => Array
+    [1052] => Array
         (
             [code] => RE1402
             [name] => STRATEGIC MARKETING
         )
 
-    [1052] => Array
+    [1053] => Array
         (
             [code] => RE2012
             [name] => RENAISSANCE DESIGN II
         )
 
-    [1053] => Array
+    [1054] => Array
         (
             [code] => RE6005
             [name] => DIGITAL TRANSFORMATION
         )
 
-    [1054] => Array
+    [1055] => Array
         (
             [code] => RE6012
             [name] => THE LAW OF OBLIGATIONS & INTELLECTUAL PROPERTY
         )
 
-    [1055] => Array
+    [1056] => Array
         (
             [code] => RE6016
             [name] => SYSTEM THINKING & HOLISTIC DECISION MAKING
         )
 
-    [1056] => Array
+    [1057] => Array
         (
             [code] => SC1001
             [name] => INTRODUCTION TO COMPUTATIONAL THINKING & PROGRAMMING
         )
 
-    [1057] => Array
+    [1058] => Array
         (
             [code] => SC1002
             [name] => AI FOUNDATION
         )
 
-    [1058] => Array
+    [1059] => Array
         (
             [code] => SC1004
             [name] => LINEAR ALGEBRA FOR COMPUTING
         )
 
-    [1059] => Array
+    [1060] => Array
         (
             [code] => SC1005
             [name] => DIGITAL LOGIC~
         )
 
-    [1060] => Array
+    [1061] => Array
         (
             [code] => SC1006
             [name] => COMPUTER ORGANISATION & ARCHITECTURE~
         )
 
-    [1061] => Array
+    [1062] => Array
         (
             [code] => SC1007
             [name] => DATA STRUCTURES & ALGORITHMS~
         )
 
-    [1062] => Array
+    [1063] => Array
         (
             [code] => SC1008
             [name] => C & C++ PROGRAMMING
         )
 
-    [1063] => Array
+    [1064] => Array
         (
             [code] => SC1124
             [name] => MATH 2: DISCRETE STRUCTURES FOR COMPUTING
         )
 
-    [1064] => Array
+    [1065] => Array
         (
             [code] => SC1304
             [name] => ARTIFICIAL INTELLIGENCE FOR SOCIAL GOOD
         )
 
-    [1065] => Array
+    [1066] => Array
         (
             [code] => SC1305
             [name] => LINEAR ALGEBRA
         )
 
-    [1066] => Array
+    [1067] => Array
         (
             [code] => SC1315
             [name] => ARTIFICIAL INTELLIGENCE
         )
 
-    [1067] => Array
+    [1068] => Array
         (
             [code] => SC2000
             [name] => PROBABILITY & STATISTICS FOR COMPUTING
         )
 
-    [1068] => Array
+    [1069] => Array
         (
             [code] => SC2001
             [name] => ALGORITHM DESIGN & ANALYSIS~
         )
 
-    [1069] => Array
+    [1070] => Array
         (
             [code] => SC2002
             [name] => OBJECT ORIENTED DESIGN & PROGRAMMING~
         )
 
-    [1070] => Array
+    [1071] => Array
         (
             [code] => SC2003
             [name] => OBJECT ORIENTED DESIGN & PROGRAMMING~
         )
 
-    [1071] => Array
+    [1072] => Array
         (
             [code] => SC2005
             [name] => OPERATING SYSTEMS~
         )
 
-    [1072] => Array
+    [1073] => Array
         (
             [code] => SC2006
             [name] => SOFTWARE ENGINEERING~
         )
 
-    [1073] => Array
+    [1074] => Array
         (
             [code] => SC2008
             [name] => COMPUTER NETWORK~
         )
 
-    [1074] => Array
+    [1075] => Array
         (
             [code] => SC2079
             [name] => MULTIDISCIPLINARY DESIGN PROJECT
         )
 
-    [1075] => Array
+    [1076] => Array
         (
             [code] => SC2103
             [name] => DIGITAL SYSTEMS DESIGN~
         )
 
-    [1076] => Array
+    [1077] => Array
         (
             [code] => SC2104
             [name] => SENSORS, INTERFACING & DIGITAL CONTROL~
         )
 
-    [1077] => Array
+    [1078] => Array
         (
             [code] => SC2107
             [name] => MICROPROCESSOR SYSTEM DESIGN & DEVELOPMENT~
         )
 
-    [1078] => Array
+    [1079] => Array
         (
             [code] => SC2203
             [name] => AUTOMATA, COMPUTABILITY & COMPLEXITY
         )
 
-    [1079] => Array
+    [1080] => Array
         (
             [code] => SC2207
             [name] => INTRODUCTION TO DATABASES~
         )
 
-    [1080] => Array
+    [1081] => Array
         (
             [code] => SC2300
             [name] => MACHINE LEARNING
         )
 
-    [1081] => Array
+    [1082] => Array
         (
             [code] => SC2306
             [name] => AI FOR SOCIETY
         )
 
-    [1082] => Array
+    [1083] => Array
         (
             [code] => SC2320
             [name] => DATA ANALYTICS & MINING
         )
 
-    [1083] => Array
+    [1084] => Array
         (
             [code] => SC2500
             [name] => PROBABILITY & STATISTICS
         )
 
-    [1084] => Array
+    [1085] => Array
         (
             [code] => SC3000
             [name] => ARTIFICIAL INTELLIGENCE~
         )
 
-    [1085] => Array
+    [1086] => Array
         (
             [code] => SC3010
             [name] => COMPUTER SECURITY~
         )
 
-    [1086] => Array
+    [1087] => Array
         (
             [code] => SC3020
             [name] => DATABASE SYSTEM PRINCIPLES~
         )
 
-    [1087] => Array
+    [1088] => Array
         (
             [code] => SC3021
             [name] => DATA SCIENCE FUNDAMENTALS~
         )
 
-    [1088] => Array
+    [1089] => Array
         (
             [code] => SC3099
             [name] => CAPSTONE PROJECT
         )
 
-    [1089] => Array
+    [1090] => Array
         (
             [code] => SC3102
             [name] => SIGNALS, SYSTEMS & TRANSFORMS
         )
 
-    [1090] => Array
+    [1091] => Array
         (
             [code] => SC3103
             [name] => EMBEDDED PROGRAMMING~
         )
 
-    [1091] => Array
+    [1092] => Array
         (
             [code] => SC4000
             [name] => MACHINE LEARNING~
         )
 
-    [1092] => Array
+    [1093] => Array
         (
             [code] => SC4001
             [name] => NEURAL NETWORK & DEEP LEARNING~
         )
 
-    [1093] => Array
+    [1094] => Array
         (
             [code] => SC4003
             [name] => INTELLIGENT AGENTS~
         )
 
-    [1094] => Array
+    [1095] => Array
         (
             [code] => SC4012
             [name] => SOFTWARE SECURITY~
         )
 
-    [1095] => Array
+    [1096] => Array
         (
             [code] => SC4015
             [name] => CYBER PHYSICAL SYSTEM SECURITY~
         )
 
-    [1096] => Array
+    [1097] => Array
         (
             [code] => SC4018
             [name] => SECURITY OPERATIONS & DETECTION ENGINEERING~
         )
 
-    [1097] => Array
+    [1098] => Array
         (
             [code] => SC4021
             [name] => INFORMATION RETRIEVAL~
         )
 
-    [1098] => Array
+    [1099] => Array
         (
             [code] => SC4023
             [name] => BIG DATA MANAGEMENT~
         )
 
-    [1099] => Array
+    [1100] => Array
         (
             [code] => SC4031
             [name] => INTERNET OF THINGS: COMMUNICATIONS & NETWORKING~
         )
 
-    [1100] => Array
+    [1101] => Array
         (
             [code] => SC4051
             [name] => DISTRIBUTED SYSTEMS~
         )
 
-    [1101] => Array
+    [1102] => Array
         (
             [code] => SC4052
             [name] => CLOUD COMPUTING~
         )
 
-    [1102] => Array
+    [1103] => Array
         (
             [code] => SC4062
             [name] => GENERATIVE ARTIFICIAL INTELLIGENCE - ADVANCED TOPICS~
         )
 
-    [1103] => Array
+    [1104] => Array
         (
             [code] => SC4063
             [name] => NETWORK SECURITY~
         )
 
-    [1104] => Array
+    [1105] => Array
         (
             [code] => SC4064
             [name] => GPU PROGRAMMING~
         )
 
-    [1105] => Array
+    [1106] => Array
         (
             [code] => SC4172
             [name] => INTERNET OF THINGS: TINY MACHINE LEARNING~
         )
 
-    [1106] => Array
+    [1107] => Array
         (
             [code] => SC5002
             [name] => ARTIFICIAL INTELLIGENCE FUNDAMENTALS & APPLICATIONS~
         )
 
-    [1107] => Array
+    [1108] => Array
         (
             [code] => SC5005
             [name] => NATURAL LANGUAGE PROCESSING, LLMS, & APPLICATIONS~
         )
 
-    [1108] => Array
+    [1109] => Array
         (
             [code] => SC5008
             [name] => DECODE THE INDUSTRY: INSIGHTS & SKILLS FOR CAREER SUCCESS~
         )
 
-    [1109] => Array
+    [1110] => Array
         (
             [code] => SC5404
             [name] => INTRODUCTION TO PROGRAM SYNTHESIS~
         )
 
-    [1110] => Array
+    [1111] => Array
         (
             [code] => SP0002
             [name] => DUTIES & DILEMMAS
         )
 
-    [1111] => Array
+    [1112] => Array
         (
             [code] => SP0007
             [name] => SUSTAINABILITY & SPACE
         )
 
-    [1112] => Array
+    [1113] => Array
         (
             [code] => SP0037
             [name] => DEVIANCE IN FABLES, FOLKLORE, & LITERATURE
         )
 
-    [1113] => Array
+    [1114] => Array
         (
             [code] => SP0057
             [name] => DRESS TO EXPRESS? STYLE-FASHION-DRESS IN GLOBAL CONTEXTS
         )
 
-    [1114] => Array
+    [1115] => Array
         (
             [code] => SP0059
             [name] => OUR-MORE-THAN-HUMAN WORLD
         )
 
-    [1115] => Array
+    [1116] => Array
         (
             [code] => SP0060
             [name] => AI & THE MAKING OF TOMORROW'S SOCIETY: GLOBAL LESSONS
         )
 
-    [1116] => Array
+    [1117] => Array
         (
             [code] => SP0061
             [name] => SCIENCE & TECHNOLOGY FOR HUMANITY
         )
 
-    [1117] => Array
+    [1118] => Array
         (
             [code] => SP0071
             [name] => LOVE & SEX
         )
 
-    [1118] => Array
+    [1119] => Array
         (
             [code] => SS5003
             [name] => INTRODUCTION TO PILATES MATWORK & HATHA YOGA*~
         )
 
-    [1119] => Array
+    [1120] => Array
         (
             [code] => SS5101
             [name] => BADMINTON*~
         )
 
-    [1120] => Array
+    [1121] => Array
         (
             [code] => SS5102
             [name] => TENNIS*~
         )
 
-    [1121] => Array
+    [1122] => Array
         (
             [code] => SS5103
             [name] => SQUASH*~
         )
 
-    [1122] => Array
+    [1123] => Array
         (
             [code] => SS5104
             [name] => BASKETBALL*~
         )
 
-    [1123] => Array
+    [1124] => Array
         (
             [code] => SS5105
             [name] => VOLLEYBALL*~
         )
 
-    [1124] => Array
+    [1125] => Array
         (
             [code] => SS5106
             [name] => NETBALL*~
         )
 
-    [1125] => Array
+    [1126] => Array
         (
             [code] => SS5107
             [name] => TABLE TENNIS*~
         )
 
-    [1126] => Array
+    [1127] => Array
         (
             [code] => SS5202
             [name] => SOCCER*~
         )
 
-    [1127] => Array
+    [1128] => Array
         (
             [code] => SS5203
             [name] => HOCKEY*~
         )
 
-    [1128] => Array
+    [1129] => Array
         (
             [code] => SS5204
             [name] => FLOORBALL*~
         )
 
-    [1129] => Array
+    [1130] => Array
         (
             [code] => SS5205
             [name] => RUGBY*~
         )
 
-    [1130] => Array
+    [1131] => Array
         (
             [code] => SS5206
             [name] => TCHOUKBALL*~
         )
 
-    [1131] => Array
+    [1132] => Array
         (
             [code] => SS5303
             [name] => INTRODUCTION TO HIP-HOP & ITS DANCES*~
         )
 
-    [1132] => Array
+    [1133] => Array
         (
             [code] => SS5305
             [name] => INTRODUCTION TO DANCES OF AMERICAN ORIGIN*~
         )
 
-    [1133] => Array
+    [1134] => Array
         (
             [code] => SS5607
             [name] => INTRODUCTION TO SPORT BIOMECHANICS*~
         )
 
-    [1134] => Array
+    [1135] => Array
         (
             [code] => SS5608
             [name] => SPORT COACHING: FOUNDATIONS OF COACHING*~
         )
 
-    [1135] => Array
+    [1136] => Array
         (
             [code] => SS5612
             [name] => FOUNDATIONS OF MOTOR BEHAVIOUR & LEARNING*~
         )
 
-    [1136] => Array
+    [1137] => Array
         (
             [code] => SU2001
             [name] => URBAN PLANNING & DESIGN*~
         )
 
-    [1137] => Array
+    [1138] => Array
         (
             [code] => SU4001
             [name] => LEADERS IN URBAN SYSTEMS & POLICY*~
